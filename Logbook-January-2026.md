@@ -55,3 +55,24 @@ Issue: [#7](https://github.com/paolino/haskell-csmt/issues/7)
 - Added support for iterating outside transactions
 - Added synchronized runner for transactions. This should help with concurrent usage of the same DB instance across multiple threads.
 - Added reset instruction to transaction DSL
+
+## Saturday 24th
+
+### Extract kv-transactions and code quality (PV)
+
+- Merged PR [refactor: use external rocksdb-kv-transactions package #12][12]
+    - Extracted kv-transactions to a separate repository [rocksdb-kv-transactions](https://github.com/paolino/rocksdb-kv-transactions)
+    - Removed internal `kv-transactions` and `rocksdb-kv-transactions` sub-libraries
+    - Updated imports: `mkCols` → `fromPairList`
+- Merged PR [Improve code quality: documentation and naming #13][13]
+    - Added Haddock documentation comments to all CSMT library modules
+    - Fixed typos: `stepSibiling` → `stepSibling`, `sibiling` → `sibling`
+    - Renamed functions for clarity: `opposite` → `oppositeDirection`, `mkCompose` → `buildComposeTree`, `mkInclusionProof` → `buildInclusionProof`
+    - Expanded README and mkdocs with concepts page and library API guide
+    - Improved justfile with dynamic file discovery using `find`
+- Merged PR [Fix repository URLs from csmt to haskell-csmt #14][14]
+    - Fixed GitHub Pages, badge links, and release URLs to use correct repository name
+
+[12]: https://github.com/paolino/haskell-csmt/pull/12
+[13]: https://github.com/paolino/haskell-csmt/pull/13
+[14]: https://github.com/paolino/haskell-csmt/pull/14
