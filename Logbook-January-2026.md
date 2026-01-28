@@ -73,6 +73,18 @@ Issue: [#7](https://github.com/paolino/haskell-csmt/issues/7)
 - Merged PR [Fix repository URLs from csmt to haskell-csmt #14][14]
     - Fixed GitHub Pages, badge links, and release URLs to use correct repository name
 
+## Wednesday 28th
+
+### Proof format improvements (PV)
+
+- Opened Issue [Simplify inclusion proof format #16][16]
+    - Plan to simplify the proof format for better client consumption
+    - Related to cardano-utxo-csmt#60
+- Closed Issue [Support transactions and column families in rocksdb #7][7]
+    - Completed via external rocksdb-kv-transactions package
+
+[7]: https://github.com/paolino/haskell-csmt/issues/7
 [12]: https://github.com/paolino/haskell-csmt/pull/12
 [13]: https://github.com/paolino/haskell-csmt/pull/13
 [14]: https://github.com/paolino/haskell-csmt/pull/14
+[16]: https://github.com/paolino/haskell-csmt/issues/16
