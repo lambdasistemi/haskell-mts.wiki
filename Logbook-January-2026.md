@@ -83,11 +83,6 @@ Issue: [#7](https://github.com/paolino/haskell-csmt/issues/7)
 - Closed Issue [Support transactions and column families in rocksdb #7][7]
     - Completed via external rocksdb-kv-transactions package
 
-### Wiki maintenance (PV)
-
-- Updated logbook with backfilled entries
-- Fixed wiki remote to use HTTPS
-
 [7]: https://github.com/paolino/haskell-csmt/issues/7
 [12]: https://github.com/paolino/haskell-csmt/pull/12
 [13]: https://github.com/paolino/haskell-csmt/pull/13
