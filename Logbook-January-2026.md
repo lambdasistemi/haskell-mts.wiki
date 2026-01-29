@@ -83,8 +83,24 @@ Issue: [#7](https://github.com/paolino/haskell-csmt/issues/7)
 - Closed Issue [Support transactions and column families in rocksdb #7][7]
     - Completed via external rocksdb-kv-transactions package
 
+## Wednesday 29th
+
+### Hackage readiness milestone (PV)
+
+- Created milestone [v0.3.5][m0.3.5] targeting Hackage readiness
+- Opened tracking issues:
+  - [#21][i21] - `cabal check` must pass
+  - [#22][i22] - Complete Haddock documentation
+  - [#23][i23] - Complete package metadata
+  - [#24][i24] - Version bounds on all dependencies
+
 [7]: https://github.com/paolino/haskell-csmt/issues/7
 [12]: https://github.com/paolino/haskell-csmt/pull/12
 [13]: https://github.com/paolino/haskell-csmt/pull/13
 [14]: https://github.com/paolino/haskell-csmt/pull/14
 [16]: https://github.com/paolino/haskell-csmt/issues/16
+[m0.3.5]: https://github.com/paolino/haskell-csmt/milestone/4
+[i21]: https://github.com/paolino/haskell-csmt/issues/21
+[i22]: https://github.com/paolino/haskell-csmt/issues/22
+[i23]: https://github.com/paolino/haskell-csmt/issues/23
+[i24]: https://github.com/paolino/haskell-csmt/issues/24
