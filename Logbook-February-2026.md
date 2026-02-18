@@ -44,5 +44,5 @@ Issues: [#27](https://github.com/paolino/haskell-csmt/issues/27), [#34](https://
 
 Issue: [#52](https://github.com/paolino/haskell-csmt/issues/52)
 
-- Opened [feat: add treePrefix to FromKV for secondary indexing #51](https://github.com/paolino/haskell-csmt/pull/51) — `treePrefix :: v -> Key` field in `FromKV` for prefixed tree keys
+- Merged [feat: add treePrefix to FromKV for secondary indexing #51](https://github.com/paolino/haskell-csmt/pull/51) — `treePrefix :: v -> Key` field in `FromKV`, insertion uses prefixed tree key, deletion queries KV first to compute it
 - Opened [#52](https://github.com/paolino/haskell-csmt/issues/52) — prefix inclusion proof: connect completeness proof to tree root
