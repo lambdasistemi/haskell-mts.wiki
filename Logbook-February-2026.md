@@ -46,3 +46,15 @@ Issue: [#52](https://github.com/paolino/haskell-csmt/issues/52)
 
 - Merged [feat: add treePrefix to FromKV for secondary indexing #51](https://github.com/paolino/haskell-csmt/pull/51) — `treePrefix :: v -> Key` field in `FromKV`, insertion uses prefixed tree key, deletion queries KV first to compute it
 - Opened [#52](https://github.com/paolino/haskell-csmt/issues/52) — prefix inclusion proof: connect completeness proof to tree root
+
+## Tuesday 24th
+
+### Snapshot API adaptation (PV)
+
+- Merged [fix: adapt to rocksdb-kv-transactions snapshot API #54](https://github.com/paolino/haskell-csmt/pull/54) — updated to new snapshot-backed transaction interface
+
+## Thursday 26th
+
+### CI fixes (PV)
+
+- Merged [fix: sanitize nix store paths in asciinema cast files #55](https://github.com/paolino/haskell-csmt/pull/55)
